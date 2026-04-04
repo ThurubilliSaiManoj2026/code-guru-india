@@ -442,6 +442,8 @@ def health():
 # ──────────────────────────────────────────
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     print("─" * 60)
     print("🚀 CodeGuru India Backend v6.0")
     print("📡 API URL:  http://localhost:8000")
